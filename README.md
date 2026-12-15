@@ -1,23 +1,41 @@
-# 💫 About Me:
-💻 Full-Stack Developer based in Gurugram — turning ideas into code.<br><br>📌 I build responsive and scalable web applications using modern technologies.<br><br>🔍 Always learning and exploring new tools, frameworks, and best practices in software development.<br><br>🌱 Currently expanding my skills in JavaScript frameworks, Python/Django, and cloud-ready apps.<br><br>🤝 I enjoy collaborating on open-source projects and learning from the developer community.
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Amit Kumar. Full-stack developer / React + React Native / .NET Core &amp; Django.">
+</p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build web and mobile apps, front to back. React, React Native, .NET Core Web API, Django. Learning system design and Python for AI/ML. Full-stack developer in Gurugram. I build responsive, scalable web apps with React and .NET Core Web API, mobile apps with React Native, and backends with Python and Django. Always learning new tools and best practices. Right now: building HomeOS, a smart-home app for ESP32 switch boards.">
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-kumar37/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amitkumar378054@gmail.com) 
+<p align="center">
+  <img src="assets/hire.svg" width="100%" alt="Open to work. Hiring a full-stack developer? I&#x27;m open to full-time roles as a Full-stack developer / IoT engineer (app + firmware). experience: 2+ years. based in: Gurugram, India. currently at: Dishaayein Technology. open to: Full-time roles. Building HomeOS end to end: React Native app, NestJS API, ESP32 firmware, relay PCBs. Ships to production: live web apps, Docker deploys, over-the-air firmware updates. Full stack: React, React Native, .NET Core, Django, NestJS, PostgreSQL, MQTT.">
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nayakamitg&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=nayakamitg&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nayakamitg&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="mailto:amitkumar378054@gmail.com"><img src="assets/contact-1.svg" width="49%" alt="Email me: amitkumar378054@gmail.com"></a>
+  <a href="https://drive.google.com/file/d/1w76np6XI0kQZkDt6OmQ_YaYjoaJ_N6uw/view?usp=drive_link"><img src="assets/contact-2.svg" width="49%" alt="Resume: View my resume (PDF)"></a>
+  <a href="https://www.linkedin.com/in/amit-kumar37/"><img src="assets/contact-3.svg" width="49%" alt="LinkedIn: in/amit-kumar37"></a>
+  <a href="https://amit-kumar.whynwho.com"><img src="assets/contact-4.svg" width="49%" alt="Portfolio: amit-kumar.whynwho.com"></a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=nayakamitg&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://github.com/nayakamitg/HOME-OS"><img src="assets/project-1.svg" width="49%" alt="HOME-OS: React Native smart-home app with live device control and voice commands."></a>
+  <a href="https://github.com/nayakamitg/LearnHub"><img src="assets/project-2.svg" width="49%" alt="LearnHub: Django REST LMS backend: courses, enrollments, payments, certificates, chat, search."></a>
+  <a href="https://github.com/nayakamitg/MFN-WEB"><img src="assets/project-3.svg" width="49%" alt="MFN-WEB: Missing Found Network: report, track and manage missing-person and found cases."></a>
+  <a href="https://github.com/nayakamitg/Employee_Task_Management"><img src="assets/project-4.svg" width="49%" alt="Employee_Task_Management: Role-based task manager for admins, managers and employees, with JWT auth."></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=nayakamitg&icon=3&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: ts, js, react, nextjs, py, django, fastapi, dotnet, cs, mysql, docker, arduino">
+</p>
 
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="nayakamitg's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of nayakamitg's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

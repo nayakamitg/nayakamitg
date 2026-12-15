@@ -1,0 +1,42 @@
+{
+  "username": "nayakamitg",
+  "name": "Amit Kumar",
+  "theme": "aurora",
+  "accent": "#5ef1ff",
+  "roles": ["Full-stack developer", "React + React Native", ".NET Core & Django"],
+  "chips": ["Gurugram, India", "Open to work"],
+  "headlines": [
+    "I build web and mobile apps, front to back.",
+    "React, React Native, .NET Core Web API, Django.",
+    "Learning system design and Python for AI/ML."
+  ],
+  "about": "Full-stack developer in Gurugram. I build responsive, scalable web apps with React and .NET Core Web API, mobile apps with React Native, and backends with Python and Django. Always learning new tools and best practices.",
+  "now": "building HomeOS, a smart-home app for ESP32 switch boards.",
+  "links": [],
+  "hire": {
+    "status": "Open to work",
+    "headline": "Hiring a full-stack developer?",
+    "sub": "I'm open to full-time roles as a",
+    "roles": ["Full-stack developer", "IoT engineer (app + firmware)"],
+    "facts": [["experience", "2+ years"], ["based in", "Gurugram, India"], ["currently at", "Dishaayein Technology"], ["open to", "Full-time roles"]],
+    "why": [
+      "Building HomeOS end to end: React Native app, NestJS API, ESP32 firmware, relay PCBs.",
+      "Ships to production: live web apps, Docker deploys, over-the-air firmware updates.",
+      "Full stack: React, React Native, .NET Core, Django, NestJS, PostgreSQL, MQTT."
+    ],
+    "contacts": [
+      {"kind": "email", "label": "Email me", "handle": "amitkumar378054@gmail.com", "url": "mailto:amitkumar378054@gmail.com"},
+      {"kind": "resume", "label": "Resume", "handle": "View my resume (PDF)", "url": "https://drive.google.com/file/d/1w76np6XI0kQZkDt6OmQ_YaYjoaJ_N6uw/view?usp=drive_link"},
+      {"kind": "linkedin", "label": "LinkedIn", "handle": "in/amit-kumar37", "url": "https://www.linkedin.com/in/amit-kumar37/"},
+      {"kind": "website", "label": "Portfolio", "handle": "amit-kumar.whynwho.com", "url": "https://amit-kumar.whynwho.com"}
+    ]
+  },
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "HOME-OS", "description": "React Native smart-home app with live device control and voice commands.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "LearnHub", "description": "Django REST LMS backend: courses, enrollments, payments, certificates, chat, search.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "MFN-WEB", "description": "Missing Found Network: report, track and manage missing-person and found cases.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Employee_Task_Management", "description": "Role-based task manager for admins, managers and employees, with JWT auth.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["ts", "js", "react", "nextjs", "py", "django", "fastapi", "dotnet", "cs", "mysql", "docker", "arduino"]
+}
