@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="mailto:amitkumar378054@gmail.com"><img src="assets/contact-1.svg" width="49%" alt="Email me: amitkumar378054@gmail.com"></a>
-  <a href="https://drive.google.com/file/d/1w76np6XI0kQZkDt6OmQ_YaYjoaJ_N6uw/view?usp=drive_link"><img src="assets/contact-2.svg" width="49%" alt="Resume: View my resume (PDF)"></a>
+  <a href="https://drive.google.com/file/d/1sg17QRE-BzYRfBznRHe0sEFrk8st5MG5/view?usp=drive_link"><img src="assets/contact-2.svg" width="49%" alt="Resume: View my resume (PDF)"></a>
   <a href="https://www.linkedin.com/in/amit-kumar37/"><img src="assets/contact-3.svg" width="49%" alt="LinkedIn: in/amit-kumar37"></a>
   <a href="https://amit-kumar.whynwho.com"><img src="assets/contact-4.svg" width="49%" alt="Portfolio: amit-kumar.whynwho.com"></a>
 </p>
